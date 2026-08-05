@@ -1,6 +1,9 @@
 # LICENSE AGREEMENT
+
 **Version:** 1.0.1
+
 **Effective Date:** 2026-07-30, **Latest Version Change Date:** 2026-08-05
+
 **Copyright (c) 2026 Vaibhav Agarwal, HAAI™ (Human Augmented Artificial Intelligence). All rights reserved.**
 
 ---
@@ -30,11 +33,13 @@ This License is designed to prevent appropriation of the Repository Materials' v
 Contributors to this repository enjoy a special commercial liberty that encourages active participation and monetisation of their own creations built on the Repository Materials.
 
 - **What you can do:**
+
   - Build, develop, and sell your own products, services, or applications that **incorporate** the Repository Materials or any Derivative Works.
   - Earn revenue, royalties, or any other income from those products/services.
   - Use the materials internally within your own business (research, development, production, etc.).
 
 - **What you cannot do:**
+
   - Sublicense, grant licenses, or otherwise authorise third parties to use the Repository Materials.
   - Act as a reseller, marketplace, platform, or conduit that provides the materials to non‑contributors for commercial purposes.
   - Waive, modify, or bypass the License terms for anyone who is not a Contributor.
@@ -49,21 +54,27 @@ By contributing, you unlock these commercial rights for yourself and help sustai
 ## 1. DEFINITIONS
 
 ### 1.1 Repository Materials
+
 Means the code, scripts, documentation, models, datasets (if any), configuration files, build files, examples, and any derivative works thereof, whether in source or object form, provided under this License.
 
 ### 1.2 Derivative Works
+
 Means works based upon or derived from the Repository Materials, including modifications, translations, adaptations, integrations, combinations that incorporate any portion of the Repository Materials or any substantial portion of their functionality.
 
 ### 1.3 Contributions
+
 Means material submitted to the Repository by a Contributor, including pull requests, issues containing code changes, commits, documentation changes, and any other submissions intended to be incorporated into the Repository Materials.
 
 ### 1.4 Contributor
+
 Means any person or entity that has made a Contribution to the Repository Materials and whose name (handle) appears in the Repository's commit history or pull request history, or otherwise is clearly identified as a Contributor in repository records.
 
 ### 1.5 Non-Commercial Use
+
 Means use that is not "Commercial Use" under Section 2.
 
 ### 1.6 Commercial Use
+
 Means any use, directly or indirectly, for or in connection with any of the following:
 
 (a) Use by or for any individual, company, organization, partnership, or other business entity, whether or not the User charges money;
@@ -79,9 +90,11 @@ Means any use, directly or indirectly, for or in connection with any of the foll
 For clarity, "Commercial Use" includes both (i) business/internal use and (ii) selling/distributing/monetizing, and includes hosted/remote access and SaaS-like usage.
 
 ### 1.7 Generative AI / AI Enablement Costs
+
 Means costs where the Repository Materials or Derivative Works are used in Generative AI, data science, artificial intelligence, data engineering, evaluation, fine-tuning, inference, deployment, serving, or operationalization workflows—whether using hosted models/APIs or local/hybrid systems.
 
 ### 1.8 Revenue Contribution
+
 Means gross revenue (before taxes; net of documented refunds, chargebacks, and bad debt where demonstrable) attributable to or derived from the Commercial Use of the Repository Materials or any Derivative Works.
 
 Revenue Contribution includes (without limitation):
@@ -93,6 +106,7 @@ Revenue Contribution includes (without limitation):
 (c) Revenue or consideration attributable to or derived from AI/ML/GenAI enablement and related compute/algorithm/service enablement where the Repository Materials or Derivative Works are a material component of enabling the Commercial Use, including where revenue is tied to capability, outcomes, predictions, automation, or operational improvement.
 
 ### 1.9 Exclusions from Revenue Contribution
+
 Are limited to:
 
 (a) refunds/chargebacks where documented;
@@ -102,12 +116,15 @@ Are limited to:
 All other revenue or consideration is included unless the User provides clear and documented separation.
 
 ### 1.10 Reporting Period
+
 Means each calendar quarter.
 
 ### 1.11 Royalty Rate
+
 Means 4.04% (four point zero four percent).
 
 ### 1.12 Licensor
+
 Means Vaibhav Agarwal, HAAI™ (Human Augmented Artificial Intelligence), email: bitphill@tuta.com.
 
 ---
@@ -468,7 +485,7 @@ The Repository Materials may include or reference third-party materials. Your ri
 
 This License is governed by the laws of India.
 
-Venue for any dispute shall be [to be determined by Licensor if needed] unless otherwise prohibited by law.
+Venue for any dispute shall be \[to be determined by Licensor if needed\] unless otherwise prohibited by law.
 
 ---
 
@@ -581,6 +598,7 @@ If you are a Contributor and claim the Contributor exemption:
 ### For Contributors (Individuals or Entities with Contributions in this Repository):
 
 ✅ **YOU MAY:**
+
 - Build and sell your own products/services using Repository Materials
 - Monetize your own derivative products
 - Use internally for your own business operations
@@ -588,6 +606,7 @@ If you are a Contributor and claim the Contributor exemption:
 - Earn income, revenue, and profits from your own products
 
 ❌ **YOU MAY NOT:**
+
 - Sublicense or license Repository Materials to third parties
 - Act as a platform/marketplace for Repository Materials
 - Resell or redistribute Repository Materials as a service to non-contributors
@@ -595,6 +614,7 @@ If you are a Contributor and claim the Contributor exemption:
 - Enable third-party commercial access without proper licensing
 
 ⚠️ **REQUIREMENTS:**
+
 - Must clearly attribute original Repository and Licensor
 - Must include this License in distributions containing Repository Materials
 - Cannot misrepresent origin or endorsement
