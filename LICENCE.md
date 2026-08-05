@@ -1,6 +1,6 @@
 # LICENSE AGREEMENT
-**Version:** 1.0.0
-**Effective Date:** 2026-07-30
+**Version:** 1.0.1
+**Effective Date:** 2026-07-30, **Latest Version Change Date:** 2026-08-05
 **Copyright (c) 2026 Vaibhav Agarwal, HAAI™ (Human Augmented Artificial Intelligence). All rights reserved.**
 
 ---
@@ -25,7 +25,7 @@ This License is designed to prevent appropriation of the Repository Materials' v
 
 ---
 
-## 0. CONTRIBUTOR EXEMPTION – QUICK SUMMARY *(Section 2.3)*
+## 0. CONTRIBUTOR EXEMPTION – QUICK SUMMARY *(Section 2.3)*
 
 Contributors to this repository enjoy a special commercial liberty that encourages active participation and monetisation of their own creations built on the Repository Materials.
 
@@ -116,7 +116,7 @@ Means Vaibhav Agarwal, HAAI™ (Human Augmented Artificial Intelligence), email:
 
 ### 2.1 Non-Commercial License Grant (Free)
 
-Subject to Sections 3, 4, 5, 6, 7, and 8:
+Subject to Sections 3, 4, 5, 11, 12, and 13:
 
 (a) You are permitted to use, reproduce, prepare Derivative Works of, and modify the Repository Materials solely for Non-Commercial Use.
 
@@ -286,19 +286,143 @@ Stating or claiming "non-profit," "community," "research-only," "internal R&D," 
 
 ---
 
-## 6. TERM AND TERMINATION
+## 6. PRIOR PATENT HOLDER AND PRIOR-ART EXEMPTION
 
-### 6.1 Term
+### 6.1 Scope of the Exemption
+
+Any author, holder, organization, or conscious entity that holds a patent on, or can demonstrably establish prior invention or discovery of, a core principle that later appears in this Repository is exempt from both:
+
+(a) the royalty obligations of Section 4; and
+
+(b) the licensing constraints of this License,
+
+provided that such exemption is strictly limited to the specific core principle(s) covered by the patent(s), invention, or discovery that the claimant holds. This exemption applies whether the core principle was invented or discovered before it was mentioned by the author or any Contributor of this Repository, and whether that invention or discovery arose before it landed in this Repository or after it landed here.
+
+### 6.2 Priority Requirement
+
+The exemption in Section 6.1 applies only where the claimant's invention or discovery of the core principle predates the mention or disclosure of that principle by the author or any Contributor of this Repository, irrespective of whether the claimant encountered this Repository before or after that principle appeared here.
+
+### 6.3 Proof of Priority and Ownership
+
+To rely on this exemption, the claimant must be able to establish both priority and genuine ownership of the core principle by at least one of the following:
+
+(a) digital footprint or timestamped digital records;
+
+(b) patent-registry records or an equivalent recognized patent-registration methodology;
+
+(c) physical note-keeping whose age is independently verifiable (for example, via carbon dating or an equivalent forensic dating method), together with verification that the material genuinely belongs to the claimant (i.e., that it is his/her/its own).
+
+### 6.4 Limits of the Exemption
+
+This exemption extends only to the specific core principle(s) the claimant has established under Sections 6.2 and 6.3. It does not exempt the claimant from this License with respect to any other Repository Materials, Derivative Works, or the particular code, expression, or implementation authored by the author or Contributors of this Repository.
+
+---
+
+## 7. INDEPENDENT IMPLEMENTATION OF KNOWN OR GENERAL-KNOWLEDGE CONCEPTS
+
+### 7.1 General-Knowledge Concepts
+
+Certain concepts and principles used in the Repository are inspired by, known from, or belong to general knowledge (for example, the concept of "emotion"). This License does not claim ownership of such underlying concepts or principles in the abstract.
+
+### 7.2 Independent Implementation Is Free
+
+Where a person or entity independently implements such an inspired, known, or general-knowledge concept or principle—without copying from or deriving from the Repository Materials or any Derivative Works—that independent implementation is free from the constraints of this License for public use, including Commercial Use, and carries no royalty obligation to the author or Contributors.
+
+### 7.3 Licensing Depends on the Nature of the Implementation
+
+Whether a given implementation is free under Section 7.2, or instead remains governed by this License, is a subjective and fact-specific determination based on the nature of the implementation:
+
+(a) **Exact Copy** — an implementation that reproduces the Repository Materials (or any substantial portion of them) is fully subject to this License, including its Commercial Use and royalty terms;
+
+(b) **Derivation** — an implementation derived from the Repository Materials is a Derivative Work and remains subject to this License;
+
+(c) **Independent Approach** — an implementation genuinely arrived at independently of the Repository Materials is free of this License's constraints under Section 7.2.
+
+### 7.4 Burden and Interpretation
+
+A party claiming an "independent approach" should be able to reasonably demonstrate independent creation. Where an implementation reproduces the expression, structure, or substantial functionality of the Repository Materials, it will be treated as an exact copy or a derivation rather than an independent approach.
+
+---
+
+## 8. FOUNDERS — DEFINITION AND STATUS
+
+### 8.1 Founders
+
+"Founders" means, collectively, the author, Contributors, owners, maintainers, testers, and governors of this Repository.
+
+### 8.2 Author
+
+"Author" means the person who made the first commit to this Repository. Even if a Founder migrates, forks, mirrors, or re-hosts this Repository to some other place or platform in furtherance of this initiative, the definition and identity of the Author does not change and continues to refer to the same person who made the first commit to the original Repository.
+
+### 8.3 Continuity Across Migration
+
+The identity and status of the Founders, and in particular of the Author, persist across any migration or re-hosting of the Repository undertaken in furtherance of this initiative.
+
+---
+
+## 9. ROYALTY DISTRIBUTION AND FOUNDER DISENGAGEMENT
+
+### 9.1 Equal Distribution
+
+All royalties that accrue to the Repository's Founders (the author, Contributors, owners, maintainers, testers, and governors) as a whole shall always be distributed equally among the then-current Founders.
+
+### 9.2 Disengagement by Vote
+
+Equal distribution under Section 9.1 continues with respect to each Founder until the majority, acting in accordance with the voting process described in this License (Blockchain-Based Immutable Record Keeping, and the interim mechanism in Section 10), decides to disengage that Founder from the Repository going forward.
+
+### 9.3 Author's Veto
+
+The Author (the first committer, as defined in Section 8.2) is exempt from the disengagement voting process. The Author holds a veto to remain and cannot be disengaged by vote. The Author may nonetheless choose to disengage voluntarily if the Author sees fit.
+
+### 9.4 Effect of Disengagement
+
+Once a Founder is disengaged:
+
+(a) the disengaged Founder loses all privileges and rights arising from Founder status, including any right to further equal royalty distribution accruing after the disengagement takes effect; and
+
+(b) the disengaged person is thereafter treated as, and is subject to the same rules of this License applicable to, their public role (for example, Contributor or ordinary User) as defined in this License.
+
+---
+
+## 10. GOVERNANCE AND VOTING (INTERIM MECHANISM)
+
+### 10.1 Target: Decentralised, Near-Immutable Voting
+
+The intended governance mechanism for this initiative is a reliable decentralised voting solution with near-immutable record keeping (Blockchain-Based Immutable Record Keeping), enabling Decentralised Governance of the Core Vision.
+
+### 10.2 Interim Mechanism
+
+Until such a reliable decentralised solution is found or implemented, voting shall be conducted through a record-keeping method in which:
+
+(a) voting input is submitted to the Author; and
+
+(b) the record is privately shared with the Founders participating in the voting process,
+
+so that no party can rig the voting or governance system.
+
+### 10.3 Acknowledged Risk
+
+The Founders acknowledge that, for the time being, this interim mechanism carries risk due to the nature of the internet and its reliance on the Author as a coordinating point.
+
+### 10.4 Priority
+
+Implementing the reliable decentralised, near-immutable voting solution shall be treated as a priority once sufficient interest and a sufficient number of Founders become associated with this initiative.
+
+---
+
+## 11. TERM AND TERMINATION
+
+### 11.1 Term
 
 This License begins on the Effective Date and continues until terminated.
 
-### 6.2 Termination for Breach
+### 11.2 Termination for Breach
 
 If you materially breach this License (including failure to report, failure to pay royalties due, refusal to provide records upon reasonable request), the Licensor may terminate this License immediately by notice.
 
 Termination may occur regardless of whether the User intended to breach, if the breach affects royalty compliance and this License's hybrid non-profit purpose.
 
-### 6.3 Effects of Termination
+### 11.3 Effects of Termination
 
 Upon termination:
 
@@ -310,19 +434,19 @@ Upon termination:
 
 ---
 
-## 7. WARRANTIES AND LIMITATION OF LIABILITY
+## 12. WARRANTIES AND LIMITATION OF LIABILITY
 
-### 7.1 Disclaimer
+### 12.1 Disclaimer
 
 To the maximum extent permitted by law, the Repository Materials are provided "AS IS" and "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, OR THAT THE REPOSITORY MATERIALS WILL BE ERROR-FREE.
 
-### 7.2 Limitation
+### 12.2 Limitation
 
 To the maximum extent permitted by law, in no event will the Licensor or Contributors be liable for any indirect, incidental, special, consequential, or exemplary damages, or any loss of profits, data, or business interruption, arising OUT OF OR RELATED TO this License or the use of or inability to use the Repository Materials.
 
 ---
 
-## 8. INDEMNITY (LIMITED)
+## 13. INDEMNITY (LIMITED)
 
 To the maximum extent permitted by law, you agree to defend, indemnify, and hold harmless the Licensor and Contributors from and against any claims, damages, losses, liabilities, costs, and expenses (including reasonable attorneys' fees) arising from:
 
@@ -334,13 +458,13 @@ To the maximum extent permitted by law, you agree to defend, indemnify, and hold
 
 ---
 
-## 9. THIRD-PARTY MATERIALS
+## 14. THIRD-PARTY MATERIALS
 
 The Repository Materials may include or reference third-party materials. Your rights and obligations for those components are governed by their respective licenses.
 
 ---
 
-## 10. GOVERNING LAW
+## 15. GOVERNING LAW
 
 This License is governed by the laws of India.
 
@@ -348,7 +472,7 @@ Venue for any dispute shall be [to be determined by Licensor if needed] unless o
 
 ---
 
-## 11. ENTIRE AGREEMENT
+## 16. ENTIRE AGREEMENT
 
 This License constitutes the entire agreement between you and the Licensor regarding the Repository Materials and supersedes prior understandings.
 
@@ -356,7 +480,7 @@ If any provision is held unenforceable, the remainder remains in effect.
 
 ---
 
-## 12. CONTACT
+## 17. CONTACT
 
 For commercial licensing terms, reporting, and royalty administration:
 
@@ -366,9 +490,9 @@ bitphill@tuta.com
 
 ---
 
-## 13. HOW TO COMPLY (PRACTICAL GUIDANCE FOR COMPANIES/USERS)
+## 18. HOW TO COMPLY (PRACTICAL GUIDANCE FOR COMPANIES/USERS)
 
-### 13.1 Determine whether your use is "Non-Commercial" or "Commercial"
+### 18.1 Determine whether your use is "Non-Commercial" or "Commercial"
 
 Your use is Commercial if ANY of the following apply:
 
@@ -384,7 +508,7 @@ Your use is Commercial if ANY of the following apply:
 
 If none of the above apply, and your use is truly non-commercial, then your use may be Non-Commercial.
 
-### 13.2 If your use is Non-Commercial
+### 18.2 If your use is Non-Commercial
 
 You may:
 
@@ -394,7 +518,7 @@ You may:
 
 You do NOT pay royalties because no royalties are triggered.
 
-### 13.3 If your use is Commercial
+### 18.3 If your use is Commercial
 
 You must, for each quarter in which you have Commercial Use, either:
 
@@ -402,7 +526,7 @@ You must, for each quarter in which you have Commercial Use, either:
 
 (b) pay royalties under this License and file quarterly reports.
 
-### 13.4 What to include in "Revenue Contribution" (practical examples)
+### 18.4 What to include in "Revenue Contribution" (practical examples)
 
 Include Revenue Contribution amounts where Repository Materials or Derivative Works are a material component of enabling the commercial activity, including:
 
@@ -414,13 +538,13 @@ Include Revenue Contribution amounts where Repository Materials or Derivative Wo
 
 (d) revenue tied to AI/ML/GenAI capability, automation, predictions, analytics, transformations, or recommendations produced using the Repository Materials/derivatives, including where such revenue is packaged under broader product lines.
 
-### 13.5 What royalties are NOT a "direct cost" deduction
+### 18.5 What royalties are NOT a "direct cost" deduction
 
 Royalties are calculated as 4.04% of Revenue Contribution; you cannot reduce royalty liability by claiming that you paid model/API costs or compute costs.
 
 Compute costs (including LLM costs and local hardware running costs) may be relevant only to identifying which activities are Commercial Use and how revenue is attributable—not as a deduction from royalty rate.
 
-### 13.6 How to report "Revenue Contribution" when bundled
+### 18.6 How to report "Revenue Contribution" when bundled
 
 If your business bundles many components into one price:
 
@@ -430,7 +554,7 @@ If your business bundles many components into one price:
 
 Avoid claiming "not attributable" if the Repository Materials/derivatives are a material component of the delivered capability.
 
-### 13.7 Anti-loophole compliance (what you must not do)
+### 18.7 Anti-loophole compliance (what you must not do)
 
 Do not:
 
@@ -442,7 +566,7 @@ Do not:
 
 (d) rely on vague "research/internal" labels where the activity meets the definition of Commercial Use.
 
-### 13.8 Contributor exemption notice (if applicable)
+### 18.8 Contributor exemption notice (if applicable)
 
 If you are a Contributor and claim the Contributor exemption:
 
@@ -452,7 +576,7 @@ If you are a Contributor and claim the Contributor exemption:
 
 ---
 
-## 14. CONTRIBUTORS: COMMERCIAL USE SUMMARY
+## 19. CONTRIBUTORS: COMMERCIAL USE SUMMARY
 
 ### For Contributors (Individuals or Entities with Contributions in this Repository):
 
@@ -478,4 +602,4 @@ If you are a Contributor and claim the Contributor exemption:
 
 ---
 
-**END OF LICENSE**#
+**END OF LICENSE**
