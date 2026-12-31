@@ -1,6 +1,10 @@
 # Created by https://www.toptal.com/developers/gitignore/api/rust,scala,python,java,powershell,batch,ruby,intellij
 # Edit at https://www.toptal.com/developers/gitignore?templates=rust,scala,python,java,powershell,batch,ruby,intellij
 
+/docs/know-ledge/**
+/docs/numero-logic/**
+.DS_Store
+
 ### Batch ###
 # BatchFiles
 *.bat

@@ -1,0 +1,17 @@
+docs/ license
+=============
+
+Copyright (c) 2026 Vaibhav Agarwal, HAAI, and HAAI contributors.
+
+Original notes and documentation in this folder are licensed under
+Creative Commons Attribution 4.0 International.
+
+SPDX: CC-BY-4.0
+
+Full text: ../LICENSES/CC-BY-4.0.txt
+
+Third-party books under know-ledge/written-references-books/ are not
+HAAI materials. Those files keep their own copyrights. They are not
+relicensed by this file.
+
+Code does not live here. The code module is vessel/, under AGPL-3.0-or-later.

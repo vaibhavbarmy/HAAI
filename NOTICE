@@ -1,0 +1,41 @@
+HAAI NOTICE
+
+Copyright (c) 2026 Vaibhav Agarwal, HAAI, and HAAI contributors.
+
+Public code: AGPL-3.0-or-later. See LICENSE and vessel/LICENSE.
+Original docs: CC-BY-4.0. See docs/LICENSE.
+Closed corporate or government use: LICENSES/COMMERCIAL-1.0.md.
+
+Independent implementation
+--------------------------
+
+Copyright covers expression in this repository: code, original notes,
+and the structure of original docs. It does not cover ideas, methods,
+procedures, or principles.
+
+If a person or entity independently implements a concept from these
+notes, without copying or deriving repository materials, that work is
+outside this license, including commercial use, when independent
+creation can be shown.
+
+An exact copy, or a derivative of repository materials, stays under
+the license of the path it came from.
+
+Third-party books
+-----------------
+
+Files under docs/know-ledge/written-references-books/ are third-party
+works. HAAI does not relicense them. Do not treat them as HAAI
+materials.
+
+No warranty
+-----------
+
+The materials are provided as is, without warranty, to the extent
+allowed by law.
+
+Earlier license
+---------------
+
+Copies already received under LICENCE.md 1.0.x stay under those terms.
+New distributions use LICENSE.

@@ -1,0 +1,28 @@
+vessel/ license
+===============
+
+Copyright (c) 2026 Vaibhav Agarwal, HAAI, and HAAI contributors.
+
+This folder is the HAAI code module (the vessel).
+
+License: GNU Affero General Public License, version 3 or later.
+SPDX: AGPL-3.0-or-later
+
+Full text: ../LICENSES/AGPL-3.0.txt
+
+You may use, modify, and run this code if you keep corresponding source
+available under the same license, including when users interact with it
+over a network.
+
+Closed corporate or government use needs a paid commercial license.
+See ../LICENSE and ../LICENSES/COMMERCIAL-1.0.md.
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published
+by the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU Affero General Public License for more details.

@@ -1,0 +1,123 @@
+HAAI licenses
+=============
+
+Copyright (c) 2026 Vaibhav Agarwal, HAAI (Human Augmented Artificial
+Intelligence), and HAAI contributors.
+
+This repository uses a different license by path. Read the LICENSE file
+in each folder. Full texts live in LICENSES/.
+
+Public code is OSI open source under AGPL-3.0-or-later. Closed corporate
+or government use needs a paid commercial license. That split is the
+MySQL dual-license flow, written below.
+
+Path                         License
+----                         -------
+vessel/                      AGPL-3.0-or-later
+                             Code module. Network use must offer source.
+                             SPDX: AGPL-3.0-or-later
+
+docs/ authored notes         CC-BY-4.0
+README.md, ETHICS.md         SPDX: CC-BY-4.0
+
+docs/know-ledge/             Not a HAAI license. Third-party books stay
+written-references-books/    under their own copyrights. Do not treat
+                             those files as HAAI materials.
+
+LICENSES/COMMERCIAL-1.0.md   Paid closed-use license. Not a public grant.
+
+Earlier copies received under LICENCE.md 1.0.x stay under those terms.
+New distributions of this repository use the licenses named here.
+
+Trademark: HAAI. See TRADEMARK.md.
+
+Contributions: CLA required. See CONTRIBUTING.md and CLA.md.
+
+Not legal advice. Have a lawyer review the commercial license and CLA
+before relying on them.
+
+
+MySQL dual-license flow
+-----------------------
+
+MySQL AB published the same database under GPL for the public, and sold
+a commercial license to customers who needed to keep a combined product
+closed. HAAI uses that flow with AGPL, because HAAI is meant to run as
+a network service.
+
+The public copy and the paid copy are the same work. The difference is
+the permission.
+
+```
+                         HAAI materials
+                    (vessel code + original docs)
+                               |
+               +---------------+---------------+
+               |                               |
+               v                               v
+     Independent work?                  Copy or derive
+     Prove independent                  repository materials
+     creation                           |
+               |                        |
+               v                        v
+     Free. Outside this         Need to keep modifications
+     license. Copyright         or a combined work closed?
+     does not cover ideas.              |
+                          +-------------+-------------+
+                          |                           |
+                          v                           v
+                   No. Stay open                 Yes. Closed use
+                   AGPL-3.0-or-later             Paid commercial
+                   Anyone may use,               license required
+                   including companies           LICENSES/COMMERCIAL-1.0.md
+                   and governments.              Default fee: 4.04% of
+                   Share corresponding           attributable revenue,
+                   source, including             or a negotiated fee.
+                   network / SaaS use.           Ethics use-plan and
+                   No royalty.                   AI-misuse best effort
+                                                 required on this path.
+```
+
+Flow, step by step
+------------------
+
+1. If the work is an independent implementation, and independent
+   creation can be shown, this license does not apply. Ideas,
+   methods, and principles in the notes are not owned by copyright.
+
+2. If the work copies or derives HAAI repository materials, the
+   public license applies.
+
+3. Public path (MySQL GPL analogue): take AGPL-3.0-or-later. Use,
+   modify, and run HAAI, including inside a company or government,
+   if corresponding source stays available under AGPL. Hosted or
+   network use must offer that source to users who interact with
+   the service. No fee.
+
+4. Closed path (MySQL commercial analogue): if a corporate or
+   government user wants to keep modifications or a combined work
+   closed, they must buy a commercial license from the Licensor.
+   AGPL recipients cannot grant that exception. Only the copyright
+   holders can.
+
+5. The commercial path requires a written use plan for ethical
+   purpose, and documented best-effort controls against AI misuse.
+   Those duties bind commercial licensees. They are not conditions
+   of AGPL use.
+
+6. Dual licensing only works if HAAI can license every contribution.
+   Outside patches need the CLA. The CLA keeps the public AGPL copy
+   available, and lets HAAI sell closed-use exceptions.
+
+Who pays
+--------
+
+- Individual, company, or government, AGPL complied with: no fee.
+- Company or government that wants closed source: commercial license.
+- Support, hosting, and trademark permission may be sold separately.
+  Those sales are not a substitute for AGPL duties on the public path.
+
+Contact for commercial closed-use licenses:
+
+Vaibhav Agarwal, HAAI
+bitphill@tuta.com

@@ -18,3 +18,34 @@ Human Augmented Artificial Intelligence.
 
 Let's build in public. 
 Because my belief is a closed system is just a blocker for evolution to happen. Due to lack of freedom to a caged bird!!! <(● )
+
+## Layout
+
+- `vessel/` — code module (the vessel)
+- `docs/` — original notes
+- `LICENSE` — path map and MySQL dual-license flow
+
+## Run the vessel
+
+```bash
+python3 vessel/src/haai/greeting.py
+```
+
+## License
+
+Public code in `vessel/` is [AGPL-3.0-or-later](LICENSES/AGPL-3.0.txt).
+Original docs are [CC-BY-4.0](LICENSES/CC-BY-4.0.txt).
+
+Anyone, including a company or government, may use the public grant if
+corresponding source stays available under AGPL, including network use.
+
+Closed corporate or government use needs a paid commercial license:
+[LICENSES/COMMERCIAL-1.0.md](LICENSES/COMMERCIAL-1.0.md). Default fee
+4.04% of attributable revenue, or a negotiated fee. Contact:
+bitphill@tuta.com.
+
+The overall map and the MySQL dual-license flow are in [LICENSE](LICENSE).
+
+Contributions need the [CLA](CLA.md). See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Not legal advice.
